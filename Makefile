@@ -1,4 +1,4 @@
-PX_VERSION := 3.7.2
+PX_VERSION := 3.7.2.2
 
 SHELL := /bin/bash
 .ONESHELL:
